@@ -203,7 +203,7 @@
 <body>
     <div class="presentation">
         <div class="progress" id="progress"></div>
-        <div class="slide-counter" id="slideCounter">1 / 8</div>
+        <div class="slide-counter" id="slideCounter">1 / 7</div>
         <div class="fullscreen-hint" id="fullscreenHint">Presiona F para pantalla completa</div>
 
         <!-- ===================== SLIDE 1: PORTADA (DARK) ===================== -->
@@ -332,71 +332,58 @@
             </div>
         </div>
 
-        <!-- ===================== SLIDE 5: CONTENIDO IA (LIGHT) ===================== -->
-        <div class="slide slide-light" id="slide5">
-            <span class="section-tag">Contenido</span>
-            <h2>Contenido <span class="highlight">IA</span> para tu nueva tienda</h2>
-            <p class="subtitle" style="margin-bottom: 10px;">Im&aacute;genes y videos generados con IA a partir de tu fotograf&iacute;a profesional existente</p>
-            <div class="combo-grid">
-                <div class="combo-card">
-                    <div class="combo-name">Combo Start</div>
-                    <div class="combo-includes">40 im&aacute;genes<br>+ 6 videos</div>
-                    <div class="combo-original">$2.380.000</div>
-                    <div class="combo-price">$1.908.000</div>
-                    <div class="pricing-currency">COP +IVA</div>
-                    <div class="combo-save">Ahorras $472.000</div>
+        <!-- ===================== SLIDE 5: PROPUESTA ECONOMICA (LIGHT) ===================== -->
+        <div class="slide slide-light" id="slide5" style="padding-top: 70px;">
+            <span class="section-tag">Propuesta econ&oacute;mica</span>
+            <h2 style="margin-bottom: 24px;">Tu nueva tienda + <span class="highlight">contenido listo</span></h2>
+            <div style="display: flex; flex-direction: column; gap: 24px; max-width: 900px; width: 100%;">
+                <!-- MIGRACION -->
+                <div>
+                    <div style="font-size: 11px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: #16a34a; margin-bottom: 10px;">Migraci&oacute;n Shopify &mdash; Pago &uacute;nico</div>
+                    <div class="pricing-card recommended" style="max-width: 440px; padding: 28px 24px;">
+                        <div class="pricing-recommended-tag">Esencial</div>
+                        <div class="pricing-amount">$4.500.000</div>
+                        <div class="pricing-currency">COP +IVA</div>
+                        <div class="pricing-total-note">Dise&ntilde;o + migraci&oacute;n completa + videos de capacitaci&oacute;n</div>
+                    </div>
                 </div>
-                <div class="combo-card recommended">
-                    <div class="pricing-recommended-tag">Mejor valor</div>
-                    <div class="combo-name">Combo Performance</div>
-                    <div class="combo-includes">80 im&aacute;genes<br>+ 15 videos</div>
-                    <div class="combo-original">$4.650.000</div>
-                    <div class="combo-price">$3.618.000</div>
-                    <div class="pricing-currency">COP +IVA</div>
-                    <div class="combo-save">Ahorras $1.032.000</div>
-                </div>
-                <div class="combo-card">
-                    <div class="combo-name">Combo Ultra</div>
-                    <div class="combo-includes">160 im&aacute;genes<br>+ 25 videos</div>
-                    <div class="combo-original">$8.100.000</div>
-                    <div class="combo-price">$5.760.000</div>
-                    <div class="pricing-currency">COP +IVA</div>
-                    <div class="combo-save">Ahorras $2.340.000</div>
-                </div>
-            </div>
-            <div class="pricing-note">
-                <p style="font-size: 14px; color: #9ca3af;">Ideal para alimentar tu nueva tienda Shopify, pauta y redes sociales con contenido fresco.</p>
-                <p style="margin-top: 8px;"><span style="display: inline-block; padding: 4px 14px; border-radius: 50px; font-size: 11px; font-weight: 700; background: #FEF3C7; color: #92400E;">Precio de lanzamiento</span></p>
-            </div>
-        </div>
-
-        <!-- ===================== SLIDE 6: INVERSION (LIGHT) ===================== -->
-        <div class="slide slide-light" id="slide6">
-            <span class="section-tag">Inversi&oacute;n</span>
-            <h2>Inversi&oacute;n para la <span class="highlight">nueva tienda</span></h2>
-            <div class="pricing-layout">
-                <div class="pricing-card recommended">
-                    <div class="pricing-recommended-tag">Esencial</div>
-                    <div class="pricing-label">Migraci&oacute;n Shopify</div>
-                    <div class="pricing-amount">$4.500.000</div>
-                    <div class="pricing-currency">COP +IVA &mdash; Pago &uacute;nico</div>
-                    <div class="pricing-total-note">Dise&ntilde;o + migraci&oacute;n + capacitaci&oacute;n</div>
-                </div>
-                <div class="pricing-card">
-                    <div class="pricing-label">Contenido IA</div>
-                    <div class="pricing-detail" style="margin-bottom: 4px; font-size: 12px;">Opcional</div>
-                    <div class="pricing-amount">$1.908.000</div>
-                    <div class="pricing-currency">COP +IVA &mdash; Desde Combo Start</div>
+                <!-- CONTENIDO IA -->
+                <div>
+                    <div style="font-size: 11px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: #16a34a; margin-bottom: 10px;">Contenido IA &mdash; Opcional <span style="display: inline-block; padding: 2px 10px; border-radius: 50px; font-size: 10px; font-weight: 700; background: #FEF3C7; color: #92400E; margin-left: 8px; vertical-align: middle;">Precio de lanzamiento</span></div>
+                    <div class="combo-grid" style="margin-top: 0; gap: 14px;">
+                        <div class="combo-card" style="padding: 22px 18px;">
+                            <div class="combo-name">Start</div>
+                            <div class="combo-includes" style="font-size: 13px;">40 imgs + 6 videos</div>
+                            <div class="combo-price" style="font-size: 28px;">$1.908.000</div>
+                            <div class="pricing-currency">COP +IVA</div>
+                            <div class="combo-save">Ahorras $472.000</div>
+                        </div>
+                        <div class="combo-card recommended" style="padding: 22px 18px;">
+                            <div class="pricing-recommended-tag" style="font-size: 10px; padding: 4px 14px;">Mejor valor</div>
+                            <div class="combo-name">Performance</div>
+                            <div class="combo-includes" style="font-size: 13px;">80 imgs + 15 videos</div>
+                            <div class="combo-price" style="font-size: 28px;">$3.618.000</div>
+                            <div class="pricing-currency">COP +IVA</div>
+                            <div class="combo-save">Ahorras $1.032.000</div>
+                        </div>
+                        <div class="combo-card" style="padding: 22px 18px;">
+                            <div class="combo-name">Ultra</div>
+                            <div class="combo-includes" style="font-size: 13px;">160 imgs + 25 videos</div>
+                            <div class="combo-price" style="font-size: 28px;">$5.760.000</div>
+                            <div class="pricing-currency">COP +IVA</div>
+                            <div class="combo-save">Ahorras $2.340.000</div>
+                        </div>
+                    </div>
                 </div>
             </div>
-            <div class="pricing-note">
+            <div class="pricing-note" style="margin-top: 20px;">
                 <p>Una sola venta adicional de un mueble de $3M <span class="highlight-note">ya recupera la inversi&oacute;n en migraci&oacute;n.</span></p>
-                <p style="margin-top: 12px; font-size: 14px; color: #9ca3af;">Tiempo estimado de migraci&oacute;n: 3-4 semanas. Tu tienda actual sigue funcionando.</p>
+                <p style="margin-top: 8px; font-size: 14px; color: #9ca3af;">Migraci&oacute;n: 3-4 semanas. Tu tienda actual sigue funcionando.</p>
             </div>
         </div>
 
-        <!-- ===================== SLIDE 7: FAQ (LIGHT) ===================== -->
-        <div class="slide slide-light" id="slide7">
+        <!-- ===================== SLIDE 6: FAQ (LIGHT) ===================== -->
+        <div class="slide slide-light" id="slide6">
             <span class="section-tag">Preguntas frecuentes</span>
             <h2>Resolvemos tus <span class="highlight">dudas</span></h2>
             <div class="faq-list">
@@ -419,8 +406,8 @@
             </div>
         </div>
 
-        <!-- ===================== SLIDE 8: CIERRE (DARK) ===================== -->
-        <div class="slide slide-dark slide-cierre" id="slide8">
+        <!-- ===================== SLIDE 7: CIERRE (DARK) ===================== -->
+        <div class="slide slide-dark slide-cierre" id="slide7">
             <div style="display: flex; align-items: center; gap: 24px; margin-bottom: 50px;">
                 <img src="https://static.wixstatic.com/media/6ad9a9_42dd1d250cef4703854302c7471fdaf0~mv2.png/v1/fill/w_258,h_198,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/simbolo%20vintario%20blanco%20sin%20fondo-79.png" alt="Vintario" style="width: 70px; opacity: 0.9;">
                 <span style="font-size: 28px; color: #334155; font-weight: 300;">&times;</span>
@@ -445,7 +432,7 @@
 
     <script>
         let currentSlide = 1;
-        const totalSlides = 8;
+        const totalSlides = 7;
 
         function showSlide(n) {
             document.querySelectorAll('.slide').forEach(s => s.classList.remove('active'));
